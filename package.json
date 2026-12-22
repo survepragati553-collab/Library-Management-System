@@ -1,0 +1,37 @@
+{
+    "name": "3.library-managment-system",
+    "version": "1.0.0",
+    "description": "A Library Management API Backend developed using Node.js, Express.js, MongoDB and Mongoose.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/survepragati553-collab/Library-Management-System.git"
+    },
+    "keywords": [
+        "library",
+        "management-system",
+        "mern",
+        "express",
+        "mongodb"
+    ],
+    "author": "Pragati Pravin Surve",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/survepragati553-collab/Library-Management-System/issues"
+    },
+    "homepage": "https://github.com/survepragati553-collab/Library-Management-System#readme",
+    "dependencies": {
+        "bcryptjs": "^3.0.3",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "mongoose": "^9.13.6"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
